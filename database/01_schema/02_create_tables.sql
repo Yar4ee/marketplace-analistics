@@ -104,7 +104,7 @@ create table raw.reviews(
         references raw.orders(order_id)
 );
 
-create table raw.geolo  cation(
+create table raw.geolocation(
     geolocation_id bigint generated always as identity primary key,
     geolocation_zip_code_prefix varchar(5) not null,
     geolocation_lat double precision not null,
